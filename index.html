@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sojourn in Paradise - Hôtel Rialto San Pédro</title>
+    <meta name="description"
+        content="Découvrez une expérience balnéaire unique à San Pédro. Luxe, calme et gastronomie fine à l'Hôtel Rialto.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header id="mainHeader">
+        <div class="header-container">
+            <div class="brand">
+                <img src="assets/logo.png" alt="Rialto Luxe" class="logo">
+                <div class="nav-decorative-img">
+                    <img src="assets/sunset.jpg" alt="Decor" class="mini-flourish">
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#rooms">Chambres</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">À Propos</a></li>
+                </ul>
+            </nav>
+            <a href="#booking-cta" class="btn-action nav-cta">Réserver</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Full Impact Hero -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="pre-title-wow">Luxury Oceanside</span>
+                <h1>Le Rialto</h1>
+                <p>Où le ciel embrasse l'océan à San Pédro.</p>
+                <div class="hero-actions">
+                    <a href="#rooms" class="btn-action">Explorer les Chambres</a>
+                    <a href="#about" class="btn-outline" style="margin-left: 1rem;">L'Hôtel</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section-padding" id="about" style="background: #fff;">
+            <div class="about-container">
+                <div class="about-image reveal">
+                    <img src="assets/building_palm.jpg" alt="L'Hôtel Rialto Architecture">
+                    <div class="about-stat">
+                        <span class="gold-text">Depuis 2010</span>
+                        <p>Hospitalité Ivoirienne</p>
+                    </div>
+                </div>
+                <div class="about-text reveal">
+                    <span class="pre-title-wow" style="color: var(--primary-orange);">L'Héritage</span>
+                    <h2>À Propos de Nous</h2>
+                    <p class="lead-text">Situé au cœur de la perle du Bas-Sassandra, l'Hôtel Rialto est bien plus qu'une
+                        destination : c'est une invitation au voyage immobile.</p>
+                    <p>Notre établissement marie avec élégance le charme tropical de San Pédro et un service de classe
+                        mondiale. Que vous veniez pour affaires ou pour le plaisir, nous avons créé un sanctuaire où
+                        chaque détail est pensé pour votre bien-être.</p>
+                    <ul class="about-perks">
+                        <li>✦ Accès direct à la plage</li>
+                        <li>✦ Cadre paisible et sécurisé</li>
+                        <li>✦ Équipe dédiée à l'excellence</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Staggered Gallery -->
+        <section class="section-padding" id="rooms" style="background: var(--bg-white);">
+            <div class="section-title reveal">
+                <span class="serif" style="font-size: 1.5rem; font-style: italic; color: var(--primary-orange);">Votre
+                    Refuge Privé</span>
+                <h2>Nos Sanctuaires</h2>
+            </div>
+
+            <div class="interactive-grid">
+                <!-- Deluxe -->
+                <article class="room-card-v3 reveal">
+                    <div class="room-image-v3">
+                        <img src="assets/deluxe.jpg" alt="Deluxe Room">
+                    </div>
+                    <div class="room-info-v3">
+                        <h3>Chambre Deluxe</h3>
+                        <p style="color: var(--text-muted);">L'élégance pure combinée à un confort absolu.</p>
+                        <div class="room-price-v3">56 000 FCFA <small>/ nuit</small></div>
+                        <button class="btn-action trigger-booking" data-room="Chambre Deluxe">Réserver Ce
+                            Refuge</button>
+                    </div>
+                </article>
+
+                <!-- Mini Suite -->
+                <article class="room-card-v3 reveal">
+                    <div class="room-image-v3">
+                        <img src="assets/mini_suite.jpg" alt="Mini Suite">
+                    </div>
+                    <div class="room-info-v3">
+                        <h3>Mini Suite</h3>
+                        <p style="color: var(--text-muted);">Un espace généreux avec salon privé pour vos moments de
+                            détente.</p>
+                        <div class="room-price-v3">61 000 FCFA <small>/ nuit</small></div>
+                        <button class="btn-action trigger-booking" data-room="Mini Suite">Sélectionner La Suite</button>
+                    </div>
+                </article>
+
+                <!-- Suite Comfort -->
+                <article class="room-card-v3 reveal">
+                    <div class="room-image-v3">
+                        <img src="assets/suite.jpg" alt="Suite Comfort">
+                    </div>
+                    <div class="room-info-v3">
+                        <h3>Suite tout Confort</h3>
+                        <p style="color: var(--text-muted);">L'apogée du luxe balnéaire pour des souvenirs inoubliables.
+                        </p>
+                        <div class="room-price-v3">116 000 FCFA <small>/ nuit</small></div>
+                        <button class="btn-action trigger-booking" data-room="Suite tout Confort">Réserver Le
+                            Prestige</button>
+                    </div>
+                </article>
+
+                <!-- Standard -->
+                <article class="room-card-v3 reveal">
+                    <div class="room-image-v3">
+                        <img src="assets/simple.jpg" alt="Standard Room">
+                    </div>
+                    <div class="room-info-v3">
+                        <h3>Chambre Standard</h3>
+                        <p style="color: var(--text-muted);">Simplicité et volume (50m²) pour un repos total.</p>
+                        <div class="room-price-v3">46 000 FCFA <small>/ nuit</small></div>
+                        <button class="btn-action trigger-booking" data-room="Chambre Standard">Choisir Cette
+                            Chambre</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Gourmet Experience / Services -->
+        <section class="gourmet-section" id="services">
+            <div class="gourmet-flex">
+                <div class="gourmet-img reveal">
+                    <img src="assets/fish.jpg" alt="Fish Gourmet">
+                    <img src="assets/pizza.jpg" alt="Pizza Gourmet" class="floated-img">
+                </div>
+                <div class="gourmet-text reveal">
+                    <span class="pre-title-wow" style="color: var(--primary-orange);">Expérience Sensorielle</span>
+                    <h2>Services & Gastronomie</h2>
+                    <p style="font-size: 1.5rem; margin-top: 2rem; color: #CCC; font-weight: 300;">
+                        Notre restaurant vous propose une évasion culinaire où les produits de la mer se marient aux
+                        saveurs internationales.<br><br>
+                        Détendez-vous également au bord de notre piscine azur ou profitez de notre service de
+                        conciergerie 24/7.
+                    </p>
+                    <div class="service-icons">
+                        <div class="s-icon"><span>🏊</span> Piscine</div>
+                        <div class="s-icon"><span>🍽️</span> Restaurant</div>
+                        <div class="s-icon"><span>💆</span> Spa & Détente</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation CTA Section -->
+        <section class="reservation-section section-padding" id="booking-cta">
+            <div class="res-box reveal">
+                <div class="res-text">
+                    <h2>Prêt pour l'évasion ?</h2>
+                    <p>Réservez dès maintenant votre séjour au Rialto et bénéficiez de nos tarifs exclusifs.</p>
+                </div>
+                <div class="res-action">
+                    <button class="btn-action trigger-booking" data-room=""
+                        style="background: var(--text-dark); padding: 1.5rem 4rem;">Faire une demande</button>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7;">Réponse garantie sous 24h.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Interactive Booking Modal -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="bookingFormContainer">
+                <h2 style="font-size: 2.5rem; margin-bottom: 0.5rem; color: var(--deep-teal);">Votre Réservation</h2>
+                <p style="margin-bottom: 1.5rem; color: var(--text-muted);">Complétez le formulaire ci-dessous et notre
+                    équipe vous contactera dans les 24h.</p>
+                <form id="bookingForm">
+                    <div style="margin-bottom: 1.5rem;">
+                        <input type="text" placeholder="Votre Nom Complet" required class="luxury-input">
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <input type="email" placeholder="Votre Email" required class="luxury-input">
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <select id="roomTypeSelect" required class="luxury-input luxury-select">
+                            <option value="" disabled>Type de chambre souhaitée…</option>
+                            <option value="Chambre Standard">Chambre Standard — 46 000 FCFA / nuit</option>
+                            <option value="Chambre Deluxe">Chambre Deluxe — 56 000 FCFA / nuit</option>
+                            <option value="Mini Suite">Mini Suite — 61 000 FCFA / nuit</option>
+                            <option value="Suite tout Confort">Suite tout Confort — 116 000 FCFA / nuit</option>
+                        </select>
+                    </div>
+                    <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+                        <input type="date" required class="luxury-input" placeholder="Arrivée">
+                        <input type="date" required class="luxury-input" placeholder="Départ">
+                    </div>
+                    <button type="submit" class="btn-action" style="width: 100%; border-radius: 12px;">Confirmer Ma
+                        Demande</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer style="padding: 5rem 10%; text-align: center; background: #111; color: white;">
+        <img src="assets/logo.png" alt="Logo Rialto"
+            style="height: 60px; filter: brightness(0) invert(1); opacity: 0.3; margin-bottom: 2rem;">
+        <div class="footer-links">
+            <a href="#home">Accueil</a> | <a href="#rooms">Chambres</a> | <a href="#services">Services</a> | <a
+                href="#about">À Propos</a>
+        </div>
+        <p style="color: #666; margin-top: 2rem;">© 2026 Hôtel Rialto — San Pédro, Côte d'Ivoire. Tous droits réservés.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
